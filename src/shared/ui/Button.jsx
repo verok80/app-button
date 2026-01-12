@@ -1,0 +1,40 @@
+import { getStyle } from '../lib/getStyle/getStyle';
+import styles from './Button.module.scss';
+import { Ellipsis } from 'lucide-react';
+
+export const Button = (props) => {
+   
+    const {
+  className,
+  children,
+  color = 'primary',
+  circle ,
+  cta,
+  loading,
+  type = 'button',
+  ...otherProps
+} = props;
+
+
+  const additional = [
+    className,
+    styles[color],
+
+  ]
+
+  const mode = {
+    [styles.circle]: circle,
+    [styles.cta]: cta,
+   
+  };
+
+  return (
+    <button
+    className={getStyle(styles.button, mode, additional)}
+       {...otherProps}>
+        {loading ?  <Ellipsis className={styles.loader}/> : children}
+      {!cta  && <div className={styles.underline}/>}
+      </button>
+    
+ );
+};
