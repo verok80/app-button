@@ -1,4 +1,5 @@
 import { Button } from './shared/ui/Button'
+import { Search  } from 'lucide-react';
 
 function App() {
   
@@ -26,8 +27,8 @@ function App() {
       </Button>
 
       {/* Circle button */}
-      <Button color="primary" circle>
-        C
+      <Button  circle color="primary" aria-label="Search">
+       <Search size={20}/>
       </Button>
 
       {/* CTA button */}

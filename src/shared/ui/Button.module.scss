@@ -44,7 +44,8 @@
     background-color: transparent;
     color: $blue-color;
     border: 2px solid $blue-color;
-    @include btn-underline();
+    @include btn-underline()
+   
 }
 .secondary {
     background-color: $pink-color;
@@ -66,6 +67,7 @@
 	display: flex;
 	align-items: center;
 	justify-content: center;
+   
 }
 .cta {
     background: linear-gradient(90deg,$blue-color 25%, $blue-color-light 50%, $blue-color 75%);
