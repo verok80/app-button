@@ -1,6 +1,7 @@
 import { getStyle } from '../lib/getStyle/getStyle';
+
 import styles from './Button.module.scss';
-import { Ellipsis  } from 'lucide-react';
+import { Ellipsis } from 'lucide-react';
 
 export const Button = (props) => {
    
@@ -9,6 +10,7 @@ export const Button = (props) => {
   children,
   color = 'primary', //'secondary', 'outline', 'transparent', 'disabled'
   circle ,
+  icon,
   cta,
   loading,
   type = 'button',
@@ -32,8 +34,9 @@ export const Button = (props) => {
     <button
     className={getStyle(styles.button, mode, additional)}
        {...otherProps}>
-        {loading ?  <Ellipsis className={styles.loader}/> : children}
+        {loading ?  <Ellipsis className={styles.loader}/> : icon ?? children}
       {!cta  && !circle && <div className={styles.underline}/>}
+  
       </button>
     
  );

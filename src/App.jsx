@@ -27,8 +27,7 @@ function App() {
       </Button>
 
       {/* Circle button */}
-      <Button  circle color="primary" aria-label="Search">
-       <Search size={20}/>
+      <Button  circle color="primary" aria-label="Search" icon={<Search/>}>
       </Button>
 
       {/* CTA button */}
